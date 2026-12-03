@@ -69,4 +69,4 @@ print(isSymmetric(tree_p))
 
 # I bought something so expensive
 # I studied more about binary search trees
-# IT has been 
+# IT has been snoopy
