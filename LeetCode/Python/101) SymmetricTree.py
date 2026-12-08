@@ -70,4 +70,6 @@ print(isSymmetric(tree_p))
 # I bought something so expensive
 # I studied more about binary search trees
 # LeetCode Preminum has been unlocked 
-# OpenGL for programmable shaders and othersfjdjkf
+# OpenGL for programmable shaders and others 
+# binary trees are my bane of existence
+
