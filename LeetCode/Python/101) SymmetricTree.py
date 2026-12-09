@@ -72,4 +72,5 @@ print(isSymmetric(tree_p))
 # LeetCode Preminum has been unlocked 
 # OpenGL for programmable shaders and others 
 # binary trees are my bane of existence
+#I will do work tmr no matter wut
 
