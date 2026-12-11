@@ -73,4 +73,5 @@ print(isSymmetric(tree_p))
 # OpenGL for programmable shaders and others 
 # binary trees are my bane of existence
 #I will do work tmr no matter wut i worked on myself
+#I did some work
 
