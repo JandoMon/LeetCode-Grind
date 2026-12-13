@@ -34,44 +34,42 @@ def build_tree(values):
 
     return root
 
-#Idea we have a left and right tree pointer and that will traverse and compare. If at any point they do not match then they will 
-#     """
-#     :type root: Optional[TreeNode]
-#     :rtype: bool
-#     """
-#something is not working ?
 
-
-#Use BFS(Level Order and grab the left and right node. When it comes to time to pop the values. pop two at a time. If they match then you continue)
-def isSymmetric(root):
-    if not root:
-        return False
-    if not root.right and not root.left : 
-        return False
+#Create a stack of the left side and a stack on the right side. Use preorder(Root--> Left --> Right) to traverse the two sides. 
+#Use two seperate stacks for now until logic is right and then combine into one stack for better memory efficiency 
+def isSymmetric( root):
+    result = []
+    curr_left = curr_right = root
+    stack_left = [root.left]
+    stack_right = [root.right]
     
-    deque = [root.right, root.left]
-    deque_Val = [root.right.val, root.left.val]
-    while deque:
-        node_Left = deque.popleft()
-        node_right = deque.popright()
-        if node_Left.val != node_right: 
-            return False
-        if node_Left.left
-        
- 
-    return True 
-        
+
+    while stack_left and stack_right:
+        left = stack_left.pop()
+        right = stack_right.pop()
+
+        if left is None and right is None: 
+            continue
+        if left is None or right is None or left.val != right.val: 
+                return False
+        if(left.val != right.val):
+                return False 
+
+        #Left Tree
+        stack_left.append(left.right)
+        stack_left.append(left.left)
+        #Right Tree
+        stack_right.append(right.left)
+        stack_right.append(right.right)
+
+    if stack_left or stack_right:
+        return False
+
+    return True
 
 p = [1,2,2,3,4,4,3]
 p2 = [1,2,2,None,3,None,3]
-tree_p = build_tree(p2)
+tree_p = build_tree(p)
 print(isSymmetric(tree_p))
 
-# I bought something so expensive
-# I studied more about binary search trees
-# LeetCode Preminum has been unlocked 
 # OpenGL for programmable shaders and others 
-# binary trees are my bane of existence
-#I will do work tmr no matter wut i worked on myself
-#I did some work
-
