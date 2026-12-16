@@ -15,3 +15,6 @@ def SortedArrayToBST(nums):
 
 nums = [-10,-3,0,5,9]
 print(SortedArrayToBST(nums))
+
+#how to solve the problelms 
+
