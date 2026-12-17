@@ -17,4 +17,5 @@ nums = [-10,-3,0,5,9]
 print(SortedArrayToBST(nums))
 
 #how to solve the problelms 
+#still stuck going to do this iteratively 
 
