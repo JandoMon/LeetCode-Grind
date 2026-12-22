@@ -20,3 +20,5 @@ print(SortedArrayToBST(nums))
 #still stuck going to do this iteratively 
 #binary trees are so hard
 #family dinner
+#locked in 
+
