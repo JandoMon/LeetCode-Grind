@@ -1,0 +1,14 @@
+I am trying to construct a way to check if a BST is balanced. 
+Here are some pseudo code snippets. Do not give me an answer but guide me in the right direction. If I am way off track let me know and give me hints on how I should think. 
+
+nodeDepth(node)
+    while currNode:
+        if not currNode: 
+            return 
+        depth ++; 
+        currNode.left()
+        currNode.right()
+        #the main conditional that lets us evaluate if two subtrees are balanced 
+        If | nodedepth(current_left) - nodedepth(current_right)| < 1
+            return false 
+    return true 
