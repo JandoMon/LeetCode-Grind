@@ -39,10 +39,29 @@ def isBalanced(root, depth):
         if not curr: 
             return False
         depth= depth +1 
-        
 
 
+# i think you need to use post traversal. and somehow keep track of which layer each subtree is part of 
 one = [3,9,20,None,None,15,7]
 tree_one = build_tree(one)
 
 
+# nodeDepth(node)
+#     while currNode:
+
+#        #check to see if it exist 
+#         if not currNode: 
+#             dont do the other parts  
+
+#        #increase depth by one before we go down another level
+#         depth ++; 
+
+#         #go deeper 
+#         currNode.left()
+#         currNode.right()
+
+#         #the main conditional that lets us evaluate if two subtrees are balanced 
+#         If | nodedepth(current_left) - nodedepth(current_right)| < 1
+#             return false 
+    
+#     return true 
