@@ -65,3 +65,5 @@ tree_one = build_tree(one)
 #             return false 
     
 #     return true 
+
+#I am close but I need to redirect and fix some of logic. What that is... is a mystery 
